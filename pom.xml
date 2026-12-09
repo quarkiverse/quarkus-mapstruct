@@ -5,7 +5,7 @@
     <parent>
         <groupId>io.quarkiverse</groupId>
         <artifactId>quarkiverse-parent</artifactId>
-        <version>22</version>
+        <version>26</version>
     </parent>
     <groupId>io.quarkiverse.mapstruct</groupId>
     <artifactId>quarkus-mapstruct-parent</artifactId>
@@ -26,12 +26,7 @@
   </scm>
 
     <properties>
-        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-        <maven.compiler.release>17</maven.compiler.release>
-
-        <compiler-plugin.version>3.16.0</compiler-plugin.version>
-        <quarkus.version>3.31.0</quarkus.version>
+        <quarkus.version>4.0.1</quarkus.version>
         <mapstruct.version>1.6.3</mapstruct.version>
     </properties>
 
@@ -60,13 +55,6 @@
                     <groupId>io.quarkus</groupId>
                     <artifactId>quarkus-maven-plugin</artifactId>
                     <version>${quarkus.version}</version>
-                </plugin>
-                <plugin>
-                    <artifactId>maven-compiler-plugin</artifactId>
-                    <version>${compiler-plugin.version}</version>
-                    <configuration>
-                        <parameters>true</parameters>
-                    </configuration>
                 </plugin>
                 <plugin>
                     <groupId>io.quarkus</groupId>

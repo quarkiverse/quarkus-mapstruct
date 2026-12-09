@@ -70,6 +70,15 @@ Then register the MapStruct annotation processor with the Maven compiler plugin:
 </plugin>
 ```
 
+## Compatibility
+
+| Quarkus MapStruct version | Quarkus version |
+| ------------------------- | --------------- |
+| 1.1.x                     | 3.31.0+         |
+| 4.x                       | 4.0.1+          |
+
+4.x targets Quarkus 4 and requires JDK 21. If you are still on Quarkus 3, stay on 1.1.x, which is maintained from the `1.x` branch.
+
 ## Contributors ✨
 
 Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/docs/en/emoji-key)):
