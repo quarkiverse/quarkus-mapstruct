@@ -1,0 +1,54 @@
+{
+  "files": [
+    "README.md"
+  ],
+  "imageSize": 100,
+  "commit": false,
+  "commitConvention": "angular",
+  "contributors": [
+    {
+      "login": "Postremus",
+      "name": "Martin Panzer",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1223135?v=4",
+      "profile": "https://martinpanzer.de",
+      "contributions": [
+        "code",
+        "maintenance",
+        "doc"
+      ]
+    },
+    {
+      "login": "gastaldi",
+      "name": "George Gastaldi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/54133?v=4",
+      "profile": "http://gastaldi.wordpress.com",
+      "contributions": [
+        "infra"
+      ]
+    },
+    {
+      "login": "holly-cummins",
+      "name": "Holly Cummins",
+      "avatar_url": "https://avatars.githubusercontent.com/u/11509290?v=4",
+      "profile": "https://hollycummins.com",
+      "contributions": [
+        "doc"
+      ]
+    },
+    {
+      "login": "aelfric",
+      "name": "Frank Riccobono",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3356896?v=4",
+      "profile": "https://www.frankriccobono.com",
+      "contributions": [
+        "doc"
+      ]
+    }
+  ],
+  "contributorsPerLine": 7,
+  "projectName": "quarkus-mapstruct",
+  "projectOwner": "quarkiverse",
+  "repoType": "github",
+  "repoHost": "https://github.com",
+  "skipCi": true
+}

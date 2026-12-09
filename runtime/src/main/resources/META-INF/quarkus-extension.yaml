@@ -1,11 +1,16 @@
-name: Mapstruct
+---
+name: "MapStruct"
 description: "MapStruct: Code generator for Java bean mappings using convention over configuration."
-
 metadata:
+  short-name: "mapstruct"
   keywords:
-    - mapstruct
-  guide: https://docs.quarkiverse.io/quarkus-mapstruct/dev/
-  icon-url: https://raw.githubusercontent.com/mapstruct/mapstruct.org/refs/heads/main/static/images/favicon.ico
+    - "mapstruct"
+    - "mapper"
+    - "mapping"
+    - "bean-mapping"
+    - "dto"
+  guide: "https://docs.quarkiverse.io/quarkus-mapstruct/dev/"
+  icon-url: "https://raw.githubusercontent.com/mapstruct/mapstruct.org/main/static/images/mapstruct.png"
   categories:
     - "miscellaneous"
   status: "preview"
