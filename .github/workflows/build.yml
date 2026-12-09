@@ -12,7 +12,6 @@ on:
       - '*.adoc'
       - '*.txt'
       - '.all-contributorsrc'
-      - '.github/project.yml'
   pull_request:
     paths-ignore:
       - '.gitignore'
@@ -50,11 +49,11 @@ jobs:
         if: startsWith(matrix.os, 'windows')
 
       - uses: actions/checkout@v7
-      - name: Set up JDK 17
+      - name: Set up JDK 25
         uses: actions/setup-java@v6
         with:
           distribution: temurin
-          java-version: 17
+          java-version: 25
           cache: 'maven'
 
       - name: Build with Maven
