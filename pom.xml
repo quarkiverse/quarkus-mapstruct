@@ -27,7 +27,7 @@
 
     <properties>
         <quarkus.version>4.0.1</quarkus.version>
-        <mapstruct.version>1.6.3</mapstruct.version>
+        <mapstruct.version>1.7.0</mapstruct.version>
     </properties>
 
     <dependencyManagement>
